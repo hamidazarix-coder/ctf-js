@@ -1,1 +1,1 @@
-alert("PWNED");
+alert(origin);
